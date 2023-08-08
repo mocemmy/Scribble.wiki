@@ -1,32 +1,34 @@
 # Scribble Wireframe
 
 ### Landing Page:
-![Wireframe Scribble-2](https://github.com/mocemmy/Scribble/assets/127138354/c535ae9d-c370-4b72-9361-79d323fcf1fc)
+![Wireframe Scribble-2](https://github.com/mocemmy/Scribble/assets/127138354/520a520c-ed40-492b-aad0-b45ce83b9471)
 
 ### Sign up Page:
-![Wireframe Scribble-3](https://github.com/mocemmy/Scribble/assets/127138354/967a5bc4-e0f9-43f6-8de3-3643ce155161)
+![Wireframe Scribble-3](https://github.com/mocemmy/Scribble/assets/127138354/1105b88e-7de3-4310-bd56-06a3e3945e4c)
 
 ### Login Page:
-![Wireframe Scribble-4](https://github.com/mocemmy/Scribble/assets/127138354/d9bd7391-c02f-4c4f-a3c1-edf48b840b9b)
-
+![Wireframe Scribble-4](https://github.com/mocemmy/Scribble/assets/127138354/653f7bae-b1be-4dc6-bfab-e47a52bd92aa)
 
 ### User Home Page:
-![Wireframe Scribble-5](https://github.com/mocemmy/Scribble/assets/127138354/71e23f5d-8a19-41c4-8f11-da653ff6710d)
+![Wireframe Scribble-5](https://github.com/mocemmy/Scribble/assets/127138354/aa9cc176-1456-4a9c-b881-0cd8beafb7bc)
 
 ### Book Detail Page - book information
-![Wireframe Scribble-6](https://github.com/mocemmy/Scribble/assets/127138354/0aaf4f75-cc7e-4370-9853-9b408628d623)
+![Wireframe Scribble-6](https://github.com/mocemmy/Scribble/assets/127138354/612d40e7-201f-481e-b447-cf2cce9859d3)
+
 
 ### Book Detail Page - author information
-![Wireframe Scribble-7](https://github.com/mocemmy/Scribble/assets/127138354/8f122193-0771-4327-8e8e-56b7765d3068)
+![Wireframe Scribble-7](https://github.com/mocemmy/Scribble/assets/127138354/1fc17008-f593-4d49-ba3f-2627a4a34c73)
 
 ### Book Detail Page - Review Summary
-![Wireframe Scribble-8](https://github.com/mocemmy/Scribble/assets/127138354/219197eb-9ec3-452e-989a-163501dbcde5)
+![Wireframe Scribble-8](https://github.com/mocemmy/Scribble/assets/127138354/59519988-6e4c-44e1-80e1-d8d0c49d6142)
+
 
 ### Book Detail Page - Review List
-![Wireframe Scribble-9](https://github.com/mocemmy/Scribble/assets/127138354/823bb410-8dac-417c-8d8c-ada19d9d7c2d)
+![Wireframe Scribble-9](https://github.com/mocemmy/Scribble/assets/127138354/f5d5fd68-aa5e-4982-b969-39a2fc7443d8)
+
 
 ### List View Page 
-![Wireframe Scribble-10](https://github.com/mocemmy/Scribble/assets/127138354/393647c1-330e-4789-a22e-5fe460657fde)
+![Wireframe Scribble-10](https://github.com/mocemmy/Scribble/assets/127138354/7394a1de-0c2c-48e2-a173-086f7b116701)
 
 ### Following Page:
-![Wireframe Scribble-11](https://github.com/mocemmy/Scribble/assets/127138354/7d679d76-4e13-4322-84b3-189afd0d07d8)
+![Wireframe Scribble-11](https://github.com/mocemmy/Scribble/assets/127138354/c4dc6694-70b7-4967-98c5-1b9e61d60d5d)
